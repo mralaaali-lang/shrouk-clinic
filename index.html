@@ -257,6 +257,8 @@ section{position:relative}
 .foot__bottom{margin-top:26px;padding-top:20px;border-top:1px solid var(--line-2);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.78rem;color:var(--muted-2)}
 .foot__bottom a{color:var(--brand-deep);font-weight:600}
 
+.foot__demo{margin-top:16px;font-size:.72rem;color:var(--muted-2);opacity:.8;text-align:center;letter-spacing:.3px}
+
 /* ===== واتساب عائم ===== */
 .wa-float{position:fixed;inset-inline-start:20px;bottom:20px;z-index:100;display:inline-flex;align-items:center;gap:10px;background:#1FA855;color:#fff;border-radius:999px;padding:13px 20px;font-weight:600;font-size:.9rem;box-shadow:0 16px 30px -14px rgba(31,168,85,.8);transition:transform .3s var(--ease)}
 .wa-float:hover{transform:translateY(-2px)}
@@ -714,6 +716,7 @@ section{position:relative}
       <span>© ٢٠٢٦ عيادة د. شروق — حدائق أكتوبر، الجيزة</span>
       <span>الحجز والاستفسار على واتساب</span>
     </div>
+    <p class="foot__demo">صفحة تجريبية — للعرض فقط</p>
   </div>
 </footer>
 
@@ -766,7 +769,7 @@ section{position:relative}
     if(name.length<3){err.textContent='اكتبي الاسم بالكامل من فضلك.';err.classList.add('is-on');return}
     if(!/^0?1[0-9]{9}$/.test(phone.replace(/[\s-]/g,''))){err.textContent='رقم الموبايل مش مظبوط — اكتبيه بالشكل 01xxxxxxxxx.';err.classList.add('is-on');return}
     if(!service||!day){err.textContent='اختاري الخدمة واليوم المفضل.';err.classList.add('is-on');return}
-    var msg='حجز جلسة — عيادة د. شروق'
+    var msg='[نموذج تجريبي] حجز جلسة — عيادة د. شروق'
       +'\nالاسم: '+name
       +'\nالموبايل: '+phone
       +'\nنوع الجلسة: '+service
